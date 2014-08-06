@@ -1,8 +1,19 @@
 Welcome to the vocol wiki!
 
+## Summary of our state on 2014-08-06
+
+* We have an idea of a generic workflow: from a Turtle source in a GitHub repo to automatically publishing an HTML version of the vocabulary
+* We got specgen running (however with limitations)
+* Neologism doesn't seem to be an option: not automatable; targeting humans working interactively inside Drupal
+* for now, users would have to edit Turtle files
+  * … should be sufficiently easy if we promote best practices and stick to a subset of Turtle/RDF/OWL.
+  * in future, we might want to search or develop 
+    * a WYSIWYG frontend that doesn't break the source code line arrangement (Christoph's intuition: many people tried many times, few focused on source code compatibility, never really worked)
+    * a domain-specific simplified frontend language
+
 ## specgen dependencies
 
-* https://github.com/specgen/specgen needs python-igraph (which Christoph couldn't manage to install on cygwin)
+* https://github.com/specgen/specgen (the latest and greatest!) needs python-igraph (which Christoph couldn't manage to install on cygwin, and Fabrizio neither)
 * https://github.com/zazi/specgen doesn't need python-igraph
 * specgen (maybe both of the versions mentioned above) requires an old rdflib (`pip install rdflib==3.4.0`)
 * specgen (/zazi/specgen without igraph dependency) worked on Fabrizio's Ubuntu 12.04 machine ONLY with the following bug-fixes AND rdflib 3.4.0. (python-igraph installation was not successful).

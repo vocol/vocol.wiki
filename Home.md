@@ -13,9 +13,9 @@ Welcome to the vocol wiki!
 
 ## specgen dependencies
 
-* https://github.com/specgen/specgen (the latest and greatest!) needs python-igraph (which Christoph couldn't manage to install on cygwin, and Fabrizio neither)
+* https://github.com/specgen/specgen (the latest and greatest!) needs python-igraph (which Christoph couldn't manage to install on cygwin, and Fabrizio neither) - Works fine on Mac
 * https://github.com/zazi/specgen doesn't need python-igraph
-* specgen (maybe both of the versions mentioned above) requires an old rdflib (`pip install rdflib==3.4.0`)
+* specgen (maybe both of the versions mentioned above) requires an old rdflib (`pip install rdflib==3.4.0`) - This version is also required for the version with graph
 * specgen (/zazi/specgen without igraph dependency) worked on Fabrizio's Ubuntu 12.04 machine ONLY with the following bug-fixes AND rdflib 3.4.0. (python-igraph installation was not successful).
 
 ## specgen bug (TODO fork and send pull request)

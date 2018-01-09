@@ -1,4 +1,4 @@
-Welcome to the vocol wiki!
+# Welcome to the vocol wiki!
 
 Vocabulary collaboration and build environment.
 =====

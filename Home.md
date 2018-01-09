@@ -1,6 +1,6 @@
 Welcome to the vocol wiki!
 
-VoCol - Vocabulary collaboration and build environment.
+Vocabulary collaboration and build environment.
 =====
 
 Linked Data vocabularies are a crucial building block of the Semantic Data Web and semantic-aware data-value chains.

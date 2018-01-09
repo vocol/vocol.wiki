@@ -1,8 +1,5 @@
 Welcome to the vocol wiki!
 
-## Summary of our state on 2014-08-06
-
-
 VoCol - Vocabulary collaboration and build environment.
 =====
 

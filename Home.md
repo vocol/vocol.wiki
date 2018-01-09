@@ -66,7 +66,6 @@ Below are tasks that are performed automatically by VoCol on push event:
 - [TurtleEditor](https://github.com/vocol/vocol/tree/master/TurtleEditor)
 - [Turtle validator](https://github.com/IDLabResearch/TurtleValidator)
 
-
 ## How it works
 
 ### Client Side 
@@ -103,9 +102,9 @@ For more about turtle format in http://www.w3.org/TR/turtle/.
 
 It is considered that the branching strategy affects the quality of the vocabularies. In order to design a branching model, it is important to understand the possible activities that a team can perform. Table below presents common activities of collaborative vocabulary development. These activities are classified into three categories: (1) *basic activities* (ACT1, ACT7, ACT9), (2) *semantic issues* (ACT2, ACT3, ACT4, ACT5, ACT6, ACT8) and (3) *structural issues* (ACT10, ACT11). The following figure depicts different branches to handle the mentioned categories. Basic activities have to be performed in the *Develop Branch*. Branch called *Semantic Issues* is proposed for the second category. In case of the third category a branch named *Structural Issues* has to be applied. This not restricts the flexibility of Git regarding branches. On the contrary, other branches can be used as well to complement this model. 
 
-![Table of Common Activities](https://raw.githubusercontent.com/vocol/vocol/master/Images/CommonActivitiesTable.png "Table of Common Activities")
+![Table of Common Activities](https://raw.githubusercontent.com/vocol/vocol/documentation/CommonActivitiesTable.png "Table of Common Activities")
 
-![Branching Model](https://raw.githubusercontent.com/vocol/vocol/master/Images/BranchingModel.png "Branching Model")
+![Branching Model](https://raw.githubusercontent.com/vocol/vocol/documentation/BranchingModel.png "Branching Model")
 
 ### Vocabulary Organization Structure
 
@@ -115,7 +114,7 @@ In order to enable easy collaboration between different contributors, we propose
 
 * **The vocabulary is split in multiple files** If the vocabulary contains more than 300 lines of code or covers a complex domain, it should be organized into different sub domains or modules. In this regard, we mapped sub domains with modules. When the sub domains themselves are small enough they should be represented by different files within the parent folder. Figure below presents this type of file organization applied in MobiVoc vocabulary. 
 
-  ![MobiVoc Structure](https://raw.githubusercontent.com/vocol/vocol/master/Images/MobiVocStructure.png "MobiVoc Structure")
+  ![MobiVoc Structure](https://raw.githubusercontent.com/vocol/vocol/documentation/MobiVocStructure.png "MobiVoc Structure")
 
 * **Vocabulary modules are stored in files and folders** For huge vocabularies that comprises complex domains, splitting it into files is not sufficient. This would lead to a large amount of files within a single folder. Therefore, if the sub domains are large enough to be split into files they should be represented by folders. Each folder contains files which represents modules. In this case, the folder and file structure should reflect the complex hierarchy of the overall domain. 
 
@@ -237,8 +236,6 @@ The Simple Knowledge Organization System SKOS is a W3C recommendation for modeli
 * **P-A4 Provide skos:prefLabel to complement the labeling of concepts** Use *skos:prefLabel* in combination with *rdfs:label* to complement the semantic label of the element. For instance, *skos:prefLabel* might describe a shorter definition for a concept than *rdfs:label*.
 
 * **P-A5 Use skos:altLabel to describe variations of the elements** Add complementary descriptions for the elements such as acronyms, abbreviations, spelling variants, and irregular plural/singular forms by using *skos:altLabel*.
-
-
 
 
 

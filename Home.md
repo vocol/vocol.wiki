@@ -1,8 +1,6 @@
 Welcome to the vocol wiki!
-
 Vocabulary collaboration and build environment.
 =====
-
 Linked Data vocabularies are a crucial building block of the Semantic Data Web and semantic-aware data-value chains.
 Vocabularies  reflect a consensus among experts in a certain application domain. 
 They are thus implemented in collaboration of domain experts and knowledge engineers. Particularly the presence of domain experts with little technical background requires a low-threshold vocabulary engineering environment.

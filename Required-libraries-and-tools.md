@@ -1,4 +1,3 @@
-## Required libraries and tools
 - Java v9.0+
 - NodeJS v8.0+
 - NPM v5.2.0+

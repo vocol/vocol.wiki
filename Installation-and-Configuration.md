@@ -1,5 +1,5 @@
 
-## Installation using a Virtual Machine Image (Vagrant Box)
+### Installation using a Virtual Machine Image (Vagrant Box)
 
 Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
 
@@ -101,7 +101,7 @@ This process needs to be done only once and as well configuration changes are re
 
 The following screen cast shows in details all steps listed above.
 
-<a href="https://drive.google.com/file/d/0By1pR7FDcH8obUV6OEpxeDZ3MFk/view?usp=sharing" target="_blank"><img src="https://raw.githubusercontent.com/vocol/vocol/master/Images/VoColInstallingAndConfiguring.png" 
+<a href="https://drive.google.com/file/d/0By1pR7FDcH8obUV6OEpxeDZ3MFk/view?usp=sharing" target="_blank"><img src="https://github.com/vocol/vocol/blob/documentation/VoColInstallingAndConfiguring.png" 
 alt="VoCol Installation and Configuration"  width="440" height="280" border="10" /></a>
 
 ## Installation on a Web Server

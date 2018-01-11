@@ -20,5 +20,5 @@ By using Turtle Editor which is attached to the repository, contributors can dir
 
 The following screen cast shows using of VoCol for vocabulary development.
 
-<a href="https://drive.google.com/file/d/0By1pR7FDcH8oTFpIRWxfUHdNS1k/view?usp=sharing" target="_blank"><img src="https://raw.githubusercontent.com/vocol/vocol/master/Images/WorkingwithVoCol.png" 
+<a href="https://drive.google.com/file/d/0By1pR7FDcH8oTFpIRWxfUHdNS1k/view?usp=sharing" target="_blank"><img src="https://github.com/vocol/vocol/blob/documentation/WorkingwithVoCol.png" 
 alt="VoCol Usage" width="440" height="280" border="10" /></a>

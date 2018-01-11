@@ -1,5 +1,3 @@
-## How it works
-
 ### Client Side 
 
 VoCol in client-side deals with commit event by enforcing users to realize specific requirements before pushing changes to the remote repository. Pre-commit hook get the modified files and sent to a listening service on VoCol server where these files are checked for syntax errors. Users do not have to install any tool on their machines. They just have to apply a pre-commit hook as described in [VoCol on local machine](#vocol-on-local-machine). User is allowed to push the modified vocabulary files to the remote repository only if syntax validation succeeded. 

@@ -1,4 +1,3 @@
-## Developing Vocabularies with VoCol Environment
 
 ### Vocabulary Language and Representation
 

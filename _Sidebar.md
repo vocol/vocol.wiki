@@ -6,7 +6,7 @@
     - [Installation of the VoCol Environment](#installation-and-configuration-of-vocol-environment)
     - [Configuration of the VoCol Environment](#configuration-of-the-vocol-environment)
   - [Installation on a Web Server](#installation-on-a-web-server)
-    - [Working with VoCol](#working-with-vocol)
+  - [Working with VoCol](#working-with-vocol)
       - [VoCol on local machine](#vocol-on-local-machine)
       - [VoCol on the GitHub](#vocol-on-the-github)
 

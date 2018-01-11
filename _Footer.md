@@ -1,3 +1,3 @@
                                                     
 ***
- Powered by [VoCol](http://vocol.iais.fraunhofer.de/).
+ Powered by [VoCol](http://vocol.iais.fraunhofer.de/)

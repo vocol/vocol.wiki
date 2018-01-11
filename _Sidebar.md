@@ -1,4 +1,5 @@
 **Table of Contents**
+  - [Home](https://github.com/vocol/vocol/wiki) 
   - [VoCol Features](#vocol-features)
   - [Required libraries and tools](#required-libraries-and-tools)
   - [How it works](#how-it-works)

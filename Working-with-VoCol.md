@@ -1,6 +1,4 @@
 
-### Working with VoCol
-
 #### VoCol on local machine
 
 The only step that vocabulary contributors need to perform after cloning the repository, is to install pre-commit hook by running the following command (Windows): **VoColClient\Hooks\InstallHooks.sh** 

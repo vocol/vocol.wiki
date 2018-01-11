@@ -2,9 +2,9 @@
   - [Home](https://github.com/vocol/vocol/wiki) 
   - [VoCol Features](https://github.com/vocol/vocol/wiki/VoCol-Features)
   - [Required libraries and tools](#required-libraries-and-tools)
-  - [How it works](#how-it-works)
-    - [Client Side](#client-side)
-    - [Server Side](#server-side) 
+  - [How it works](https://github.com/vocol/vocol/wiki/How-it-works)
+    - [Client Side](https://github.com/vocol/vocol/wiki/How-it-works#client-side)
+    - [Server Side](https://github.com/vocol/vocol/wiki/How-it-works#server-side) 
  
 - [Developing Vocabularies with VoCol Environment](#developing-vocabularies-with-vocol-environment)
     - [Vocabulary Language and Representation](#vocabulary-language-and-representation)

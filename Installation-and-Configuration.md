@@ -1,4 +1,4 @@
-## Installation locally or on a Web Server
+## Installation on a local machine or on a Web Server
 
 The following steps are needed to setup the VoCol Environment either on a web server or on a local machine.
 

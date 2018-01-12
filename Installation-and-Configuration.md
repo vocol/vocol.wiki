@@ -2,7 +2,8 @@
 
 The following steps are needed to setup the VoCol Environment either on on a local machine or a web server.
 
-1. To prepare the VoCol environment, you should have the following libraries installed: Java JDK, NodeJS, NPM , Rapper, Git, and Turtle-validator packages with their respective versions. They are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
+1. First, we assumed that you are using Linux-based Operating System.
+1. Next, to prepare the VoCol environment, you should have the following libraries installed: Java JDK, NodeJS, NPM , Rapper, Git, and Turtle-validator packages with their respective versions. They are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
 2. Make a new directory in this the following command-line "newFolder" is given but you are free to choose what you want, then inside the new directory, clone VoCol repository as follows:
 ```
 mkdir newFolder
@@ -44,8 +45,6 @@ The required time for complete installation and configuration of VoCol environme
 
 
 ### Installation using a Virtual Machine Image (Vagrant Box)
-
-### Installation of the VoCol Environment
 
 Prerequisite: Install VirtualBox and Vagrant, these are standard procedures and can be found on their respective Web Sites.
 

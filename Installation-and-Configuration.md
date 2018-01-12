@@ -1,15 +1,3 @@
-
-### Installation using a Virtual Machine Image (Vagrant Box)
-
-Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
-
-1. Vagrant allows running several VoCol boxes in single machine, which can be configured to monitor different repositories.
-
-2. Using Vagrant Share mechanism, the content of the VoCol Envorinment can be accessed publicly.
-
-3. You can customize the VoCol Environment by installing new tools to perform other Vocabulary Development related tasks, and share it with others as Vagrant Box.
-
-4. Since it works as an isolated operating system, you can easily manage a Vagrant Box, by stopping, starting, replacing or moving to different machine it without affecting the other running systems.
 ## Installation on a Web Server
 
 The following steps are needed to setup the VoCol Environment on your server.
@@ -28,6 +16,18 @@ After the above mentioned steps are finished, continue with VoCol configuration 
 7. This solution is compatible with all Operating Systems that are supported by Vagrant and VirtualBox.
 
 The required time for complete installation and configuration of VoCol environment (after you install VirtualBox and Vagrant and download the VoCol Box) is less than 10 minutes.
+### Installation using a Virtual Machine Image (Vagrant Box)
+
+Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
+
+1. Vagrant allows running several VoCol boxes in single machine, which can be configured to monitor different repositories.
+
+2. Using Vagrant Share mechanism, the content of the VoCol Envorinment can be accessed publicly.
+
+3. You can customize the VoCol Environment by installing new tools to perform other Vocabulary Development related tasks, and share it with others as Vagrant Box.
+
+4. Since it works as an isolated operating system, you can easily manage a Vagrant Box, by stopping, starting, replacing or moving to different machine it without affecting the other running systems.
+
 
 ### Installation of the VoCol Environment
 

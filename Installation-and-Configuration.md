@@ -9,14 +9,7 @@ The following steps are needed to setup the VoCol Environment on your server.
 6. Apply configuration files that are found in *config files* folder of this repository.
 
 After the above mentioned steps are finished, continue with VoCol configuration by running the command: **bash startup.sh** and then follow steps defined in the section **Configuration of the VoCol Environment**.
-5. It is easy to have always the latest version of VoCol, since we will provide regular updates of VoCol Box in Vagrant Cloud.
 
-6. You have to install only VirtualBox and Vagrant, and all other necessary libraries and tools are within VoCol Box. 
-
-7. This solution is compatible with all Operating Systems that are supported by Vagrant and VirtualBox.
-
-The required time for complete installation and configuration of VoCol environment (after you install VirtualBox and Vagrant and download the VoCol Box) is less than 10 minutes.
-### Installation using a Virtual Machine Image (Vagrant Box)
 
 Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
 
@@ -28,6 +21,14 @@ Installation of VoCol Environment using Vagrant technology is very straightforwa
 
 4. Since it works as an isolated operating system, you can easily manage a Vagrant Box, by stopping, starting, replacing or moving to different machine it without affecting the other running systems.
 
+5. It is easy to have always the latest version of VoCol, since we will provide regular updates of VoCol Box in Vagrant Cloud.
+
+6. You have to install only VirtualBox and Vagrant, and all other necessary libraries and tools are within VoCol Box. 
+
+7. This solution is compatible with all Operating Systems that are supported by Vagrant and VirtualBox.
+
+The required time for complete installation and configuration of VoCol environment (after you install VirtualBox and Vagrant and download the VoCol Box) is less than 10 minutes.
+### Installation using a Virtual Machine Image (Vagrant Box)
 
 ### Installation of the VoCol Environment
 

@@ -11,7 +11,7 @@ The following steps are needed to setup the VoCol Environment on your server.
 After the above mentioned steps are finished, continue with VoCol configuration by running the command: **bash startup.sh** and then follow steps defined in the section **Configuration of the VoCol Environment**.
 
 
-Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
+## Installation of VoCol Environment using Vagrant technology is very straightforward and you will receive a number of benefits.
 
 1. Vagrant allows running several VoCol boxes in single machine, which can be configured to monitor different repositories.
 
@@ -28,6 +28,7 @@ Installation of VoCol Environment using Vagrant technology is very straightforwa
 7. This solution is compatible with all Operating Systems that are supported by Vagrant and VirtualBox.
 
 The required time for complete installation and configuration of VoCol environment (after you install VirtualBox and Vagrant and download the VoCol Box) is less than 10 minutes.
+
 ### Installation using a Virtual Machine Image (Vagrant Box)
 
 ### Installation of the VoCol Environment

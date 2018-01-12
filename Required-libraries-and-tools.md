@@ -2,7 +2,7 @@
 - [NodeJS](https://nodejs.org/) v8.0+
 - [NPM](https://www.npmjs.com/get-npm) v5.2.0+
 - [Git](https://git-scm.com/)
-- [Raptor RDF Syntax Library](http://librdf.org/raptor/)
+- [Raptor RDF Syntax Library](http://librdf.org/raptor/): This library is needed to run the VoCol app. To install it, please follow the installation part on http://librdf.org/raptor/INSTALL.html
 - [OWL2VCS](https://github.com/utapyngo/owl2vcs)
 - [WebVOWL](http://vowl.visualdataweb.org/webvowl.html)
 - [CKEditor4](https://ckeditor.com/ckeditor-4/)

@@ -3,7 +3,7 @@
   - [VoCol Features](https://github.com/vocol/vocol/wiki/VoCol-Features)
   - [Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)
   - [Installation and Configuration](https://github.com/vocol/vocol/wiki/Installation-and-Configuration/)
-      - [Installation on a Web Server](https://github.com/vocol/vocol/wiki/Installation-and-Configuration#installation-on-a-web-server)
+      - [Installation on a local machine or on a Web Server](https://github.com/vocol/vocol/wiki/Installation-and-Configuration#installation-on-a-web-server)
       - [Installation using a Virtual Machine Image (Vagrant Box)](https://github.com/vocol/vocol/wiki/Installation-and-Configuration#installation-using-a-virtual-machine-image-vagrant-box)
       - [Installation of the VoCol Environment](https://github.com/vocol/vocol/wiki/Installation-and-Configuration#installation-and-configuration-of-vocol-environment)
       - [Configuration of the VoCol Environment](https://github.com/vocol/vocol/wiki/Installation-and-Configuration#configuration-of-the-vocol-environment)

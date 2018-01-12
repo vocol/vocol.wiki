@@ -1,7 +1,7 @@
 - Java v9.0+
 - NodeJS v8.0+
 - NPM v5.2.0+
-- [git](https://git-scm.com/)
+- [Git](https://git-scm.com/)
 - [Raptor RDF Syntax Library](http://librdf.org/raptor/)
 - [OWL2VCS](https://github.com/utapyngo/owl2vcs)
 - [WebVOWL](http://vowl.visualdataweb.org/webvowl.html)

@@ -22,6 +22,7 @@ sh helper/scripts/resetApp.sh
 ```
 npm start
 ```
+6. Normally, You can access the app with http://localhost:3000 if the port number was not changed. 
 
 ## Installation using a Virtual Machine Image (Vagrant Box)
 

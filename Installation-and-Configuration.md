@@ -15,9 +15,12 @@ chmod u+x  .
 ```
 4. Now, we are almost done, go "VoCol" folder and clear old data with the command-line:
 ```
+sh helper/scripts/resetApp.sh
 ```
-
-
+5. The last start is to start VoCol with NPM command-line:
+```
+npm start
+```
 
 ## Installation using a Virtual Machine Image (Vagrant Box)
 

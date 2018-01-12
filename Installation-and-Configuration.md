@@ -2,8 +2,11 @@
 
 The following steps are needed to setup the VoCol Environment either on a web server or on a local machine.
 
-1. To prepare VoCol environment, you should have the following libraries install: Java, NodeJS, NPM , rapper, and turtle-validator with respective versions. Thez are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
-2. Clone vocol repository in a new directory.
+1. To prepare the VoCol environment, you should have the following libraries installed: Java, NodeJS, NPM , Rapper, and Turtle-validator with their respective versions. They are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
+2. Make a new directory, then clone VoCol repository 
+```
+mkdir newFolder
+```
 3. Give permissions on the included files in the directory.
 5. Install Rapper for syntax validation. 
 6. Apply configuration files that are found in *config files* folder of this repository.

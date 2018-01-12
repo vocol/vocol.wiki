@@ -10,7 +10,17 @@ Installation of VoCol Environment using Vagrant technology is very straightforwa
 3. You can customize the VoCol Environment by installing new tools to perform other Vocabulary Development related tasks, and share it with others as Vagrant Box.
 
 4. Since it works as an isolated operating system, you can easily manage a Vagrant Box, by stopping, starting, replacing or moving to different machine it without affecting the other running systems.
+## Installation on a Web Server
 
+The following steps are needed to setup the VoCol Environment on your server.
+
+1. Install libraries: Java, NodeJS, NPM , rapper, and turtle-validator with respective versions as listed in section **Required libraries and tools**. 
+2. Clone vocol repository in a new directory.
+3. Give permissions on the included files in the directory.
+5. Install Rapper for syntax validation. 
+6. Apply configuration files that are found in *config files* folder of this repository.
+
+After the above mentioned steps are finished, continue with VoCol configuration by running the command: **bash startup.sh** and then follow steps defined in the section **Configuration of the VoCol Environment**.
 5. It is easy to have always the latest version of VoCol, since we will provide regular updates of VoCol Box in Vagrant Cloud.
 
 6. You have to install only VirtualBox and Vagrant, and all other necessary libraries and tools are within VoCol Box. 
@@ -103,17 +113,5 @@ The following screen cast shows in details all steps listed above.
 
 <a href="https://drive.google.com/file/d/0By1pR7FDcH8obUV6OEpxeDZ3MFk/view?usp=sharing" target="_blank"><img src="https://github.com/vocol/vocol/blob/documentation/VoColInstallingAndConfiguring.png" 
 alt="VoCol Installation and Configuration"  width="440" height="280" border="10" /></a>
-
-## Installation on a Web Server
-
-The following steps are needed to setup the VoCol Environment on your server.
-
-1. Install libraries: Java, NodeJS, NPM , rapper, and turtle-validator with respective versions as listed in section **Required libraries and tools**. 
-2. Clone vocol repository in a new directory.
-3. Give permissions on the included files in the directory.
-5. Install Rapper for syntax validation. 
-6. Apply configuration files that are found in *config files* folder of this repository.
-
-After the above mentioned steps are finished, continue with VoCol configuration by running the command: **bash startup.sh** and then follow steps defined in the section **Configuration of the VoCol Environment**.
 
 This solution is tested in OS Ubuntu 14.04 LTS.

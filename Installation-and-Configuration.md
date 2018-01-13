@@ -2,15 +2,15 @@
 
 The following steps are needed to setup the VoCol Environment either on on a local machine or a web server.
 
-1. First, we assumed that you are using Linux-based Operating System.
-1. Next, to prepare the VoCol environment, you should have the following libraries installed: Java JDK, NodeJS, NPM , Rapper, Git, and Turtle-validator packages with their respective versions. They are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
-2. Make a new directory in this the following command-line "newFolder" is given but you are free to choose what you want, then inside the new directory, clone VoCol repository as follows:
+1. First, we assumed that you are using linux-based operating system.
+1. Next, to prepare the VoCol environment, you should have the following libraries installed: Java JDK, NodeJS, NPM, Rapper,Git ,and Turtle-validator packages with their respective versions. They are listed in section **[Required libraries and tools](https://github.com/vocol/vocol/wiki/Required-libraries-and-tools)**. 
+2. Make a new directory, in the following command-line "newFolder" is given but you are free to choose your own, then inside the new directory, clone VoCol repository as follows:
 ```
 mkdir newFolder
 cd newFolder
 git clone https://github.com/vocol/vocol.git
 ```
-3. Give The required permissions on in the new directory, again it is the "newFolder" directory here.
+3. Give the required permissions on the new directory, again it is the "newFolder" directory here.
 ```
 chmod u+x  .
 ```
@@ -18,11 +18,11 @@ chmod u+x  .
 ```
 sh helper/scripts/resetApp.sh
 ```
-5. The last start is to start VoCol with NPM command-line:
+5. The last step is to start VoCol with NPM command-line:
 ```
 npm start
 ```
-6. Normally, You can access the app with http://localhost:3000 if the port number was not changed. 
+6. Normally, You can access VoCol start page with http://localhost:3000 URL if the port number was not changed. If you clear old data as step 5 describes, then the configuration page will be displayed. otherwise, you can use http://localhost:3000/config URL for configuring VoCol.
 
 ## Installation using a Virtual Machine Image (Vagrant Box)
 

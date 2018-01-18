@@ -10,5 +10,5 @@
 - [TurtleEditor](https://github.com/vocol/vocol/tree/master/TurtleEditor)
 - [Turtle validator](https://github.com/IDLabResearch/TurtleValidator): this package is also needed to run the VoCol app. If you have the [NPM](https://www.npmjs.com/get-npm) package manager installed, then the following command-line should be given for installing this package:
 ```
-npm install -g turtle-validator
+sudo npm install -g turtle-validator
 ````

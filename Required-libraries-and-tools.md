@@ -1,4 +1,4 @@
-- [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) v9.0+
+- [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) v8.0+
 - [NodeJS](https://nodejs.org/) v8.0+
 - [NPM](https://www.npmjs.com/get-npm) v5.2.0+
 - [Git](https://git-scm.com/)
